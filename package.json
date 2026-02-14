@@ -17,7 +17,7 @@
     "allure-open": "allure open allure-report"
   },
   "dependencies": {
-    "express": "^4.21.1"
+    "express": "^4.22.1"
   },
   "keywords": ["playwright", "teams", "allure", "reportportal", "github", "pages"],
   "author": "Ishan",
